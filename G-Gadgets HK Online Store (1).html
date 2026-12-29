@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G-Gadgets HK | Quality Tech & Smart Accessories</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#0f172a',
+                            slate: '#1e293b',
+                            cyan: '#06b6d4',
+                            blue: '#2563eb',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar for smooth aesthetic */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-cyan-500 selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-slate-900 text-slate-200 text-xs sm:text-sm py-2 px-4 text-center font-medium">
+        <span class="inline-flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+            Trusted Hong Kong Online Tech Store • SF Express Delivery & MTR Meet-ups Available
+        </span>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-slate-900 via-blue-900 to-cyan-500 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <div class="leading-tight">
+                        <div class="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900">
+                            G-Gadgets <span class="text-cyan-600">HK</span>
+                        </div>
+                        <div class="text-[10px] sm:text-xs text-slate-500 font-medium hidden sm:block">
+                            Quality Tech & Smart Accessories
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                    <a href="#catalog" class="hover:text-cyan-600 transition-colors">Shop Catalog</a>
+                    <a href="#special-request" class="hover:text-cyan-600 transition-colors">Special Request</a>
+                    <a href="#how-to-order" class="hover:text-cyan-600 transition-colors">How to Order</a>
+                </nav>
+
+                <!-- Cart Button & Mobile Menu Toggle -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button id="open-cart-btn" class="relative inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white px-4 py-2.5 rounded-xl font-semibold text-sm transition-all shadow-sm active:scale-95">
+                        <svg class="w-5 h-5 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                        <span class="hidden sm:inline">Cart</span>
+                        <span id="cart-badge" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 text-xs font-bold bg-cyan-500 text-slate-950 rounded-full">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-slate-900 text-white">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-cyan-500/20 via-slate-900 to-slate-950"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+            <div class="max-w-2xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-cyan-300 text-xs font-semibold mb-5">
+                    <span>Hong Kong Direct Tech Store</span>
+                </div>
+                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-5">
+                    Smart Tech & Everyday Gadgets in <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400">Hong Kong</span>
+                </h1>
+                <p class="text-slate-300 text-base sm:text-lg mb-8 leading-relaxed">
+                    Discover reliable wireless audio, fast chargers, power banks, and desk essentials at honest HKD prices. Easy ordering directly via WhatsApp.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="#catalog" class="inline-flex items-center justify-center gap-2 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold px-6 py-3.5 rounded-xl transition-all shadow-lg shadow-cyan-500/25">
+                        Browse Gadgets
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </a>
+                    <a href="#special-request" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white border border-white/20 font-semibold px-6 py-3.5 rounded-xl transition-all">
+                        Request a Specific Item
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Badges -->
+    <section class="bg-white border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 text-sm">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="font-bold text-slate-900">Quality Checked</div>
+                        <div class="text-xs text-slate-500">Inspected before delivery</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="font-bold text-slate-900">HKD Transparent</div>
+                        <div class="text-xs text-slate-500">FPS / PayMe / AlipayHK</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="font-bold text-slate-900">Direct WhatsApp</div>
+                        <div class="text-xs text-slate-500">+852 5518 3363</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="font-bold text-slate-900">HK Delivery</div>
+                        <div class="text-xs text-slate-500">SF Express / MTR Meet-up</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Product Catalog -->
+    <main id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+            <div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">Featured Gadgets</h2>
+                <p class="text-slate-500 mt-1.5 text-sm sm:text-base">Select your preferred color or variant and add directly to your cart.</p>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div id="category-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Populated by JS -->
+        </div>
+    </main>
+
+    <!-- Special Request / Custom Order Section -->
+    <section id="special-request" class="bg-slate-900 text-white py-14 sm:py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-slate-800/80 border border-slate-700/80 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <div class="max-w-xl mb-8">
+                    <div class="inline-flex items-center gap-2 text-cyan-400 text-xs font-bold uppercase tracking-wider mb-2">
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                        Special Request
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Looking for a Specific Gadget?</h2>
+                    <p class="text-slate-300 mt-2 text-sm sm:text-base">
+                        Can't find what you need in our catalog? Tell us the item you're looking for and add it to your cart. We'll confirm availability and send you a quote in HK$ via WhatsApp.
+                    </p>
+                </div>
+
+                <form id="custom-request-form" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="req-name" class="block text-sm font-medium text-slate-300 mb-1.5">Item Name / Description *</label>
+                            <input type="text" id="req-name" required placeholder="e.g., iPad Pro Magnetic Case, USB-C Mic" class="w-full rounded-xl bg-slate-900/90 border border-slate-700 px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="req-specs" class="block text-sm font-medium text-slate-300 mb-1.5">Preferred Color / Specs</label>
+                            <input type="text" id="req-specs" placeholder="e.g., Space Gray, 11-inch, 2m cable" class="w-full rounded-xl bg-slate-900/90 border border-slate-700 px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                        <div>
+                            <label for="req-qty" class="block text-sm font-medium text-slate-300 mb-1.5">Quantity *</label>
+                            <input type="number" id="req-qty" min="1" value="1" required class="w-full rounded-xl bg-slate-900/90 border border-slate-700 px-4 py-3 text-sm text-white focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent">
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label for="req-link" class="block text-sm font-medium text-slate-300 mb-1.5">Reference Link (Optional)</label>
+                            <input type="url" id="req-link" placeholder="https://... (optional photo or product reference)" class="w-full rounded-xl bg-slate-900/90 border border-slate-700 px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent">
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold px-7 py-3.5 rounded-xl transition-all shadow-lg shadow-cyan-500/20 active:scale-95">
+                            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                            </svg>
+                            Add Request to Cart
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Order Section -->
+    <section id="how-to-order" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">How to Order</h2>
+            <p class="text-slate-500 mt-2 text-sm sm:text-base">Simple, fast, and personal service directly with G-Gadgets HK.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm relative">
+                <div class="w-10 h-10 rounded-xl bg-slate-900 text-cyan-400 font-extrabold flex items-center justify-center mb-4">1</div>
+                <h3 class="font-bold text-slate-900 text-lg mb-1.5">Browse & Add</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Pick gadgets from our catalog or submit a special request for any item you need.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm relative">
+                <div class="w-10 h-10 rounded-xl bg-slate-900 text-cyan-400 font-extrabold flex items-center justify-center mb-4">2</div>
+                <h3 class="font-bold text-slate-900 text-lg mb-1.5">Send via WhatsApp</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Fill in your delivery preference in the cart and send your order summary to +852 5518 3363.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm relative">
+                <div class="w-10 h-10 rounded-xl bg-slate-900 text-cyan-400 font-extrabold flex items-center justify-center mb-4">3</div>
+                <h3 class="font-bold text-slate-900 text-lg mb-1.5">Confirm & Pay</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">We'll confirm stock & total in HK$. Pay conveniently via FPS, PayMe, or AlipayHK.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm relative">
+                <div class="w-10 h-10 rounded-xl bg-slate-900 text-cyan-400 font-extrabold flex items-center justify-center mb-4">4</div>
+                <h3 class="font-bold text-slate-900 text-lg mb-1.5">Fast HK Delivery</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Receive your tech via SF Express (Locker / Door-to-Door) or arrange an MTR meet-up.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-slate-800 to-cyan-600 flex items-center justify-center">
+                    <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                </div>
+                <div>
+                    <div class="text-white font-bold">G-Gadgets HK</div>
+                    <div class="text-xs text-slate-500">Quality Tech & Smart Accessories in Hong Kong</div>
+                </div>
+            </div>
+            <div class="text-center sm:text-right text-sm">
+                <div class="text-slate-300 font-medium">WhatsApp: <a href="https://wa.me/85255183363" target="_blank" rel="noopener" class="text-cyan-400 hover:underline">+852 5518 3363</a></div>
+                <div class="text-xs text-slate-500 mt-1">&copy; 2026 G-Gadgets HK. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Slide-Over Shopping Cart Drawer -->
+    <div id="cart-backdrop" class="fixed inset-0 bg-slate-950/60 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+    <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <!-- Drawer Header -->
+        <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+            <div>
+                <h3 class="text-lg font-extrabold text-slate-900">Your Order Cart</h3>
+                <p class="text-xs text-slate-500">WhatsApp Checkout: +852 5518 3363</p>
+            </div>
+            <button id="close-cart-btn" class="p-2 rounded-xl hover:bg-slate-200/80 text-slate-500 transition-colors" aria-label="Close cart">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Drawer Scrollable Body -->
+        <div class="flex-1 overflow-y-auto px-6 py-5 space-y-6">
+            <!-- Cart Items List -->
+            <div id="cart-items-container" class="space-y-4">
+                <!-- Populated by JS -->
+            </div>
+
+            <!-- Subtotal Summary -->
+            <div id="cart-summary-box" class="bg-slate-50 rounded-2xl p-4 border border-slate-200/80 hidden">
+                <div class="flex items-center justify-between text-sm text-slate-600 mb-1.5">
+                    <span>Catalog Subtotal</span>
+                    <span id="cart-subtotal" class="font-bold text-slate-900">HK$ 0</span>
+                </div>
+                <div id="custom-quote-note" class="text-xs text-cyan-700 bg-cyan-50 border border-cyan-200/70 rounded-lg px-3 py-2 mt-2 hidden">
+                    * You have special request item(s). Final quote in HK$ will be sent via WhatsApp upon confirmation.
+                </div>
+            </div>
+
+            <!-- Checkout Form -->
+            <form id="checkout-form" class="space-y-4 hidden">
+                <h4 class="font-bold text-slate-900 text-sm uppercase tracking-wider border-t border-slate-200 pt-5">Delivery & Contact Details</h4>
+                <div>
+                    <label for="cust-name" class="block text-xs font-semibold text-slate-700 mb-1">Full Name *</label>
+                    <input type="text" id="cust-name" required placeholder="Your Name" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500">
+                </div>
+                <div>
+                    <label for="cust-phone" class="block text-xs font-semibold text-slate-700 mb-1">HK Contact / WhatsApp Number *</label>
+                    <input type="tel" id="cust-phone" required placeholder="e.g., +852 9123 4567" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label for="cust-delivery" class="block text-xs font-semibold text-slate-700 mb-1">Delivery / Meet-up</label>
+                        <select id="cust-delivery" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-cyan-500">
+                            <option value="SF Express (Locker / Address)">SF Express</option>
+                            <option value="MTR Meet-up">MTR Meet-up</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="cust-payment" class="block text-xs font-semibold text-slate-700 mb-1">Payment Method</label>
+                        <select id="cust-payment" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-cyan-500">
+                            <option value="FPS">FPS</option>
+                            <option value="PayMe">PayMe</option>
+                            <option value="AlipayHK">AlipayHK</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label for="cust-notes" class="block text-xs font-semibold text-slate-700 mb-1">Preferred MTR Station / SF Locker / Notes</label>
+                    <textarea id="cust-notes" rows="2" placeholder="Optional details..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500"></textarea>
+                </div>
+            </form>
+        </div>
+
+        <!-- Drawer Footer Actions -->
+        <div id="cart-footer" class="p-5 border-t border-slate-200 bg-white space-y-2.5 hidden">
+            <button id="whatsapp-send-btn" type="button" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-4 rounded-xl transition-all shadow-md shadow-emerald-600/20 active:scale-95">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+                </svg>
+                Send Order to WhatsApp
+            </button>
+            <button id="copy-order-btn" type="button" class="w-full inline-flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold py-2.5 px-4 rounded-xl text-sm transition-all">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                Copy Order Summary
+            </button>
+            <p class="text-[11px] text-center text-slate-500">
+                Or paste your copied summary directly to <span class="font-semibold text-slate-700">+852 5518 3363</span> on WhatsApp.
+            </p>
+        </div>
+    </aside>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 translate-y-4 transition-all duration-300">
+        <div class="bg-slate-900 text-white px-5 py-3 rounded-2xl shadow-xl border border-slate-700 flex items-center gap-2.5 text-sm font-medium whitespace-nowrap">
+            <span class="w-2 h-2 rounded-full bg-cyan-400"></span>
+            <span id="toast-message">Item added to cart</span>
+        </div>
+    </div>
+
+    <script>
+        // --- Product Catalog Data ---
+        const PRODUCTS = [
+            {
+                id: 'earbuds-pro',
+                name: 'Wireless Earbuds Pro',
+                category: 'Audio',
+                price: 189,
+                description: 'Crystal clear sound, active noise reduction, and compact USB-C charging case.',
+                variants: ['White', 'Black', 'Titanium'],
+                gradient: 'from-slate-800 to-cyan-600',
+                icon: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"/></svg>`
+            },
+            {
+                id: 'gan-65w',
+                name: '65W GaN Fast Charger',
+                category: 'Charging & Power',
+                price: 145,
+                description: 'Compact 3-port fast charging block for laptops, tablets, and smartphones.',
+                variants: ['White', 'Black'],
+                gradient: 'from-blue-900 to-cyan-500',
+                icon: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/></svg>`
+            },
+            {
+                id: 'mag-powerbank',
+                name: 'Magnetic Power Bank 10,000mAh',
+                category: 'Charging & Power',
+                price: 168,
+                description: 'Snap-on wireless magnetic battery pack with 20W PD wired fast charging.',
+                variants: ['Space Gray', 'White', 'Blue'],
+                gradient: 'from-slate-900 to-blue-600',
+                icon: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21 10.5h.375c.621 0 1.125.504 1.125 1.125v2.25c0 .621-.504 1.125-1.125 1.125H21M4.5 10.5H18V15H4.5v-4.5zM3.75 18h15A2.25 2.25 0 0021 15.75v-6a2.25 2.25 0 00-2.25-2.25h-15A2.25 2.25 0 001.5 9.75v6A2.25 2.25 0 003.75 18z"/></svg>`
+            },
+            {
+                id: 'rgb-keyboard',
+                name: 'RGB Mechanical Mini Keyboard',
+                category: 'Smart Desk',
+                price: 299,
+                description: 'Compact 65% wireless mechanical keyboard with customizable RGB backlight.',
+                variants: ['Black (Red Switch)', 'White (Blue Switch)'],
+                gradient: 'from-indigo-900 to-cyan-500',
+                icon: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5a1.5 1.5 0 011.5 1.5v7.5a1.5 1.5 0 01-1.5 1.5H3.75a1.5 1.5 0 01-1.5-1.5v-7.5a1.5 1.5 0 011.5-1.5zM6.75 10.5h.008v.008H6.75V10.5zm3 0h.008v.008H9.75V10.5zm3 0h.008v.008h-.008V10.5zm3 0h.008v.008h-.008V10.5zm-6 3h6"/></svg>`
+            },
+            {
+                id: 'alu-stand',
+                name: 'Adjustable Aluminum Phone Stand',
+                category: 'Phone Accessories',
+                price: 75,
+                description: 'Foldable heavy-duty alloy desk stand with anti-slip silicone pads.',
+                variants: ['Silver', 'Space Gray'],
+                gradient: 'from-slate-700 to-slate-900',
+                icon: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75a2.25 2.25 0 00-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3"/></svg>`
+            },
+            {
+                id: 'type-c-hub',
+                name: '7-in-1 Type-C Hub',
+                category: 'Smart Desk',
+                price: 155,
+                description: '4K HDMI, 100W PD pass-through, SD/TF card reader, and 3x USB 3.0 ports.',
+                variants: ['Space Gray', 'Silver'],
+                gradient: 'from-slate-800 to-blue-700',
+                icon: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244"/></svg>`
+            },
+            {
+                id: 'bt-speaker',
+                name: 'Portable Bluetooth Speaker',
+                category: 'Audio',
+                price: 139,
+                description: 'Punchy bass, IPX5 splash resistance, and 10-hour battery life.',
+                variants: ['Midnight Black', 'Ocean Blue', 'Sand White'],
+                gradient: 'from-cyan-700 to-slate-900',
+                icon: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z"/></svg>`
+            },
+            {
+                id: 'ring-light',
+                name: 'Mini LED Selfie Ring Light',
+                category: 'Phone Accessories',
+                price: 65,
+                description: 'Clip-on rechargeable light with 3 color temperatures for calls & content.',
+                variants: ['White', 'Black'],
+                gradient: 'from-sky-600 to-indigo-800',
+                icon: `<svg class="w-16 h-16 text-white/90" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/></svg>`
+            }
+        ];
+
+        const CATEGORIES = ['All', 'Audio', 'Charging & Power', 'Phone Accessories', 'Smart Desk'];
+        const WHATSAPP_NUMBER = '85255183363';
+
+        // --- App State ---
+        let activeCategory = 'All';
+        let cart = [];
+
+        // --- DOM Elements ---
+        const categoryFiltersEl = document.getElementById('category-filters');
+        const productGridEl = document.getElementById('product-grid');
+        const cartBadgeEl = document.getElementById('cart-badge');
+        const cartBackdrop = document.getElementById('cart-backdrop');
+        const cartDrawer = document.getElementById('cart-drawer');
+        const cartItemsContainer = document.getElementById('cart-items-container');
+        const cartSummaryBox = document.getElementById('cart-summary-box');
+        const cartSubtotalEl = document.getElementById('cart-subtotal');
+        const customQuoteNote = document.getElementById('custom-quote-note');
+        const checkoutForm = document.getElementById('checkout-form');
+        const cartFooter = document.getElementById('cart-footer');
+        const toastEl = document.getElementById('toast');
+        const toastMsgEl = document.getElementById('toast-message');
+
+        // --- Toast Helper ---
+        let toastTimer = null;
+        function showToast(message) {
+            toastMsgEl.textContent = message;
+            toastEl.classList.remove('opacity-0', 'translate-y-4');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toastEl.classList.add('opacity-0', 'translate-y-4');
+            }, 2600);
+        }
+
+        // --- Render Category Filter Pills ---
+        function renderCategories() {
+            categoryFiltersEl.innerHTML = CATEGORIES.map(cat => {
+                const isActive = cat === activeCategory;
+                return `
+                    <button
+                        onclick="setCategory('${cat}')"
+                        class="whitespace-nowrap px-4 py-2 rounded-xl text-sm font-semibold transition-all ${
+                            isActive
+                                ? 'bg-slate-900 text-white shadow-sm'
+                                : 'bg-white text-slate-600 border border-slate-200 hover:border-slate-300 hover:bg-slate-50'
+                        }"
+                    >${cat}</button>
+                `;
+            }).join('');
+        }
+
+        function setCategory(cat) {
+            activeCategory = cat;
+            renderCategories();
+            renderProducts();
+        }
+
+        // --- Render Product Grid ---
+        function renderProducts() {
+            const filtered = activeCategory === 'All'
+                ? PRODUCTS
+                : PRODUCTS.filter(p => p.category === activeCategory);
+
+            productGridEl.innerHTML = filtered.map(product => {
+                const options = product.variants
+                    .map(v => `<option value="${v}">${v}</option>`)
+                    .join('');
+
+                return `
+                    <article class="bg-white rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow flex flex-col overflow-hidden group">
+                        <div class="h-44 bg-gradient-to-br ${product.gradient} flex items-center justify-center relative overflow-hidden">
+                            <div class="absolute top-3 left-3 bg-white/15 backdrop-blur-md text-white text-[11px] font-semibold px-2.5 py-1 rounded-full border border-white/20">
+                                ${product.category}
+                            </div>
+                            <div class="transform group-hover:scale-110 transition-transform duration-300">
+                                ${product.icon}
+                            </div>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col">
+                            <h3 class="font-bold text-slate-900 text-base leading-snug">${product.name}</h3>
+                            <p class="text-slate-500 text-xs mt-1.5 leading-relaxed flex-1">${product.description}</p>
+
+                            <div class="mt-4">
+                                <label for="variant-${product.id}" class="block text-[11px] font-semibold text-slate-500 uppercase tracking-wider mb-1">Variant</label>
+                                <select id="variant-${product.id}" class="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs font-medium text-slate-800 focus:outline-none focus:ring-2 focus:ring-cyan-500">
+                                    ${options}
+                                </select>
+                            </div>
+
+                            <div class="mt-5 flex items-center justify-between gap-3">
+                                <div class="text-lg font-extrabold text-slate-900">HK$ ${product.price}</div>
+                                <button
+                                    onclick="addCatalogItem('${product.id}')"
+                                    class="inline-flex items-center gap-1.5 bg-slate-900 hover:bg-cyan-600 text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors active:scale-95"
+                                >
+                                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                                    </svg>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        // --- Cart Actions ---
+        function addCatalogItem(productId) {
+            const product = PRODUCTS.find(p => p.id === productId);
+            if (!product) return;
+            const variantSelect = document.getElementById(`variant-${product.id}`);
+            const variant = variantSelect ? variantSelect.value : product.variants[0];
+            const cartKey = `${product.id}__${variant}`;
+
+            const existing = cart.find(item => item.key === cartKey);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({
+                    key: cartKey,
+                    isCustom: false,
+                    name: product.name,
+                    variant,
+                    price: product.price,
+                    qty: 1
+                });
+            }
+            updateCartUI();
+            showToast(`Added ${product.name} (${variant})`);
+        }
+
+        document.getElementById('custom-request-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('req-name').value.trim();
+            const specs = document.getElementById('req-specs').value.trim();
+            const qty = Math.max(1, parseInt(document.getElementById('req-qty').value, 10) || 1);
+            const link = document.getElementById('req-link').value.trim();
+
+            if (!name) return;
+
+            cart.push({
+                key: 'custom__' + Date.now(),
+                isCustom: true,
+                name,
+                variant: specs || 'Standard / Any',
+                link,
+                price: 0,
+                qty
+            });
+
+            this.reset();
+            document.getElementById('req-qty').value = 1;
+            updateCartUI();
+            showToast('Special request added to cart!');
+            openCart();
+        });
+
+        function changeQty(key, delta) {
+            const item = cart.find(i => i.key === key);
+            if (!item) return;
+            item.qty += delta;
+            if (item.qty <= 0) {
+                cart = cart.filter(i => i.key !== key);
+            }
+            updateCartUI();
+        }
+
+        function removeItem(key) {
+            cart = cart.filter(i => i.key !== key);
+            updateCartUI();
+        }
+
+        // --- Render Cart UI ---
+        function updateCartUI() {
+            const totalItems = cart.reduce((sum, i) => sum + i.qty, 0);
+            cartBadgeEl.textContent = totalItems;
+
+            if (cart.length === 0) {
+                cartItemsContainer.innerHTML = `
+                    <div class="text-center py-12 px-4">
+                        <div class="w-16 h-16 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                            </svg>
+                        </div>
+                        <p class="font-bold text-slate-800">Your cart is empty</p>
+                        <p class="text-xs text-slate-500 mt-1">Browse our gadgets or add a special request to get started.</p>
+                    </div>
+                `;
+                cartSummaryBox.classList.add('hidden');
+                checkoutForm.classList.add('hidden');
+                cartFooter.classList.add('hidden');
+                return;
+            }
+
+            let catalogSubtotal = 0;
+            let hasCustom = false;
+
+            cartItemsContainer.innerHTML = cart.map(item => {
+                if (item.isCustom) {
+                    hasCustom = true;
+                } else {
+                    catalogSubtotal += item.price * item.qty;
+                }
+
+                return `
+                    <div class="bg-white border border-slate-200 rounded-2xl p-3.5 flex items-start justify-between gap-3">
+                        <div class="min-w-0 flex-1">
+                            <div class="flex items-center gap-1.5">
+                                ${item.isCustom ? `<span class="text-[10px] font-bold uppercase px-1.5 py-0.5 rounded bg-cyan-100 text-cyan-800">Request</span>` : ''}
+                                <h5 class="font-bold text-slate-900 text-sm truncate">${item.name}</h5>
+                            </div>
+                            <p class="text-xs text-slate-500 mt-0.5">Specs/Color: ${item.variant}</p>
+                            ${item.link ? `<p class="text-[11px] text-cyan-600 truncate mt-0.5">${item.link}</p>` : ''}
+                            <div class="mt-2 font-bold text-sm text-slate-900">
+                                ${item.isCustom ? 'Quote upon confirmation' : `HK$ ${item.price * item.qty}`}
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-end gap-2 shrink-0">
+                            <button onclick="removeItem('${item.key}')" class="text-slate-400 hover:text-red-500 transition-colors" aria-label="Remove item">
+                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+                                </svg>
+                            </button>
+                            <div class="inline-flex items-center border border-slate-200 rounded-lg bg-slate-50">
+                                <button onclick="changeQty('${item.key}', -1)" class="w-7 h-7 flex items-center justify-center text-slate-600 hover:bg-slate-200 rounded-l-lg font-bold">-</button>
+                                <span class="px-2.5 text-xs font-bold text-slate-900">${item.qty}</span>
+                                <button onclick="changeQty('${item.key}', 1)" class="w-7 h-7 flex items-center justify-center text-slate-600 hover:bg-slate-200 rounded-r-lg font-bold">+</button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            cartSubtotalEl.textContent = `HK$ ${catalogSubtotal}`;
+            customQuoteNote.classList.toggle('hidden', !hasCustom);
+            cartSummaryBox.classList.remove('hidden');
+            checkoutForm.classList.remove('hidden');
+            cartFooter.classList.remove('hidden');
+        }
+
+        // --- Drawer Controls ---
+        function openCart() {
+            cartBackdrop.classList.remove('hidden');
+            requestAnimationFrame(() => {
+                cartDrawer.classList.remove('translate-x-full');
+            });
+        }
+
+        function closeCart() {
+            cartDrawer.classList.add('translate-x-full');
+            setTimeout(() => {
+                cartBackdrop.classList.add('hidden');
+            }, 250);
+        }
+
+        document.getElementById('open-cart-btn').addEventListener('click', openCart);
+        document.getElementById('close-cart-btn').addEventListener('click', closeCart);
+        cartBackdrop.addEventListener('click', closeCart);
+
+        // --- Build WhatsApp Order Message ---
+        function buildOrderSummary() {
+            const name = document.getElementById('cust-name').value.trim() || 'Not provided';
+            const phone = document.getElementById('cust-phone').value.trim() || 'Not provided';
+            const delivery = document.getElementById('cust-delivery').value;
+            const payment = document.getElementById('cust-payment').value;
+            const notes = document.getElementById('cust-notes').value.trim();
+
+            let subtotal = 0;
+            let hasCustom = false;
+            const lines = [];
+
+            lines.push('Hi G-Gadgets HK! I would like to place an order:');
+            lines.push('');
+            lines.push('--- ORDER ITEMS ---');
+
+            cart.forEach((item, idx) => {
+                if (item.isCustom) {
+                    hasCustom = true;
+                    lines.push(`${idx + 1}. [Special Request] ${item.name} (${item.variant}) x${item.qty} - Price to be quoted`);
+                    if (item.link) lines.push(`   Ref: ${item.link}`);
+                } else {
+                    const lineTotal = item.price * item.qty;
+                    subtotal += lineTotal;
+                    lines.push(`${idx + 1}. ${item.name} (${item.variant}) x${item.qty} - HK$ ${lineTotal}`);
+                }
+            });
+
+            lines.push('');
+            lines.push(`Catalog Subtotal: HK$ ${subtotal}${hasCustom ? ' (+ Special Request quote)' : ''}`);
+            lines.push('');
+            lines.push('--- CUSTOMER DETAILS ---');
+            lines.push(`Name: ${name}`);
+            lines.push(`Contact: ${phone}`);
+            lines.push(`Delivery: ${delivery}`);
+            lines.push(`Payment: ${payment}`);
+            if (notes) lines.push(`Notes: ${notes}`);
+
+            return lines.join('\n');
+        }
+
+        function copyTextToClipboard(text) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showToast('Order summary copied! Paste in WhatsApp.');
+            } catch (err) {
+                showToast('Please copy manually from the message.');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        document.getElementById('copy-order-btn').addEventListener('click', () => {
+            if (cart.length === 0) return;
+            copyTextToClipboard(buildOrderSummary());
+        });
+
+        document.getElementById('whatsapp-send-btn').addEventListener('click', () => {
+            if (cart.length === 0) return;
+            const summary = buildOrderSummary();
+            copyTextToClipboard(summary);
+            const encoded = encodeURIComponent(summary);
+            const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`;
+            window.open(waUrl, '_blank', 'noopener');
+        });
+
+        // --- Initialize App ---
+        renderCategories();
+        renderProducts();
+        updateCartUI();
+    </script>
+</body>
+</html>
