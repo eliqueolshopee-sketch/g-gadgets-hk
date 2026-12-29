@@ -403,7 +403,7 @@
                 category: 'Phones',
                 price: 499,
                 description: 'Dual SIM, dual standby, all network compatible 5G backup phone.',
-                variants: ['White', 'Black' ],
+                variants: ['White','Black' ],
                 gradient: 'from-slate-800 to-cyan-600',
                 image: '1798529905357.jpeg',
             },
@@ -553,7 +553,9 @@
                                 ${product.category}
                             </div>
                             <div class="transform group-hover:scale-110 transition-transform duration-300">
-                                ${product.icon}
+                                ${product.image
+  ? `<img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover" />`
+  : product.icon}
                             </div>
                         </div>
                         <div class="p-5 flex-1 flex flex-col">
